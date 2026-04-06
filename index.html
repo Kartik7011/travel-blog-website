@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TravelOn - Discover Incredible India</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="header">
+        <div class="container">
+            <nav class="navbar">
+                <div class="nav-brand">
+                    <a href="index.html#home">
+                        <h1 class="logo">TravelOn</h1>
+                    </a>
+                </div>
+
+                <div class="nav-menu">
+                    <a href="index.html#home" class="nav-link">Home</a>
+                    <a href="index.html#destinations" class="nav-link">Destinations</a>
+                    <a href="index.html#categories" class="nav-link">Categories</a>
+                    <a href="index.html#about" class="nav-link">About</a>
+                    <a href="index.html#contact" class="nav-link">Contact</a>
+                    <a href="login.html" class="nav-link" id="loginNavLink">Login</a>
+                </div>
+
+                <div class="nav-user-wrapper">
+                    <button id="navUserChip" class="nav-user-chip" type="button" style="display:none;">
+                        <span id="navUserChipText">Hi, User</span>
+                        <span class="nav-user-arrow">▾</span>
+                    </button>
+                    <div id="navUserMenu" class="nav-user-menu">
+                        <a href="user-story.html">My Stories</a>
+                        <a href="#" id="navLogoutLink">Logout</a>
+                    </div>
+                </div>
+
+                <div class="nav-toggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </nav>
+        </div>
+    </header>
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="container">
+                <div class="hero-text">
+                    <h1 class="hero-title">Discover Incredible India</h1>
+                    <p class="hero-subtitle">One Story at a Time</p>
+                    <p class="hero-description">Explore the rich heritage, vibrant culture, and breathtaking landscapes
+                        of India through authentic travel stories from local explorers.</p> <a href="#featured"
+                        class="btn btn--primary btn--lg hero-cta">Explore Stories</a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="featured" class="featured-section">
+        <div class="container">
+            <h2 class="section-title">Featured Stories</h2>
+            <div class="featured-grid">
+                <article class="featured-card">
+                    <div class="featured-card-image">
+                        <div class="image-placeholder taj-mahal"></div>
+                        <div class="featured-badge">Featured</div>
+                    </div>
+                    <div class="featured-card-content">
+                        <h3 class="featured-card-title"> <a href="#taj-mahal-story">Discovering the Magic of the Taj
+                                Mahal at Sunrise</a> </h3>
+                        <div class="featured-card-meta"> <span>By Ravi Sharma</span> <span>October 3, 2025</span>
+                            <span>Agra, Uttar Pradesh</span>
+                        </div>
+                        <p class="featured-card-excerpt">Experience the breathtaking beauty of the Taj Mahal as the
+                            first rays of sun illuminate this marble masterpiece. A UNESCO World Heritage site that will
+                            leave you speechless.</p>
+                        <a href="taj-mahal.html" class="read-more-btn">Read Full Story</a>
+                    </div>
+                </article>
+                <article class="featured-card">
+                    <div class="featured-card-image">
+                        <div class="image-placeholder jaipur"></div>
+                        <div class="featured-badge">Featured</div>
+                    </div>
+                    <div class="featured-card-content">
+                        <h3 class="featured-card-title"> <a href="#jaipur-story">Pink City Chronicles: Exploring
+                                Jaipur's Royal Heritage</a> </h3>
+                        <div class="featured-card-meta"> <span>By Priya Patel</span> <span>October 1, 2025</span>
+                            <span>Jaipur, Rajasthan</span>
+                        </div>
+                        <p class="featured-card-excerpt">Journey through the Pink City's magnificent palaces, from the
+                            intricate Hawa Mahal to the majestic Amber Fort, each telling stories of Rajasthan's royal
+                            past.</p> <a href="jaipur.html" class="read-more-btn">Read Full Story</a>
+                    </div>
+                </article>
+                <article class="featured-card">
+                    <div class="featured-card-image">
+                        <div class="image-placeholder kerala"></div>
+                        <div class="featured-badge">Featured</div>
+                    </div>
+                    <div class="featured-card-content">
+                        <h3 class="featured-card-title"> <a href="kerala.html">Kerala Backwaters: God's Own Country
+                                Calling</a> </h3>
+                        <div class="featured-card-meta"> <span>By Anjali Menon</span> <span>September 28, 2025</span>
+                            <span>Kerala</span>
+                        </div>
+                        <p class="featured-card-excerpt">Float through the serene backwaters of Kerala on traditional
+                            houseboats, surrounded by lush greenery and traditional village life that defines God's Own
+                            Country.</p> <a href="kerala.html" class="read-more-btn">Read Full Story</a>
+                    </div>
+                </article>
+                <article class="featured-card">
+                    <div class="featured-card-image">
+                        <div class="image-placeholder goa"></div>
+                        <div class="featured-badge">Featured</div>
+                    </div>
+                    <div class="featured-card-content">
+                        <h3 class="featured-card-title"> <a href="#goa-story">Goa Diaries: Sun, Sand, and Portuguese
+                                Legacy</a> </h3>
+                        <div class="featured-card-meta"> <span>By Marco D'Silva</span> <span>September 25, 2025</span>
+                            <span>Goa</span>
+                        </div>
+                        <p class="featured-card-excerpt">From pristine beaches to Portuguese architecture, Goa offers
+                            the perfect blend of relaxation and cultural exploration on India's western coast.</p> <a
+                            href="goa.html" class="read-more-btn">Read Full Story</a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+    <section id="destinations" class="destinations-section">
+        <div class="container">
+            <h2 class="section-title">Popular Destinations</h2>
+            <div class="destinations-grid">
+                <div class="destination-card">
+                    <div class="destination-image agra-dest"></div>
+                    <div class="destination-content">
+                        <h3>Agra</h3>
+                        <p>Uttar Pradesh</p> <span class="destination-count">3 stories</span>
+                    </div>
+                </div>
+                <div class="destination-card">
+                    <div class="destination-image jaipur-dest"></div>
+                    <div class="destination-content">
+                        <h3>Jaipur</h3>
+                        <p>Rajasthan</p> <span class="destination-count">5 stories</span>
+                    </div>
+                </div>
+                <div class="destination-card">
+                    <div class="destination-image kerala-dest"></div>
+                    <div class="destination-content">
+                        <h3>Kerala</h3>
+                        <p>God's Own Country</p> <span class="destination-count">4 stories</span>
+                    </div>
+                </div>
+                <div class="destination-card">
+                    <div class="destination-image goa-dest"></div>
+                    <div class="destination-content">
+                        <h3>Goa</h3>
+                        <p>Beach Paradise</p> <span class="destination-count">6 stories</span>
+                    </div>
+                </div>
+                <div class="destination-card">
+                    <div class="destination-image ladakh-dest"></div>
+                    <div class="destination-content">
+                        <h3>Ladakh</h3>
+                        <p>Jammu & Kashmir</p> <span class="destination-count">3 stories</span>
+                    </div>
+                </div>
+                <div class="destination-card">
+                    <div class="destination-image varanasi-dest"></div>
+                    <div class="destination-content">
+                        <h3>Varanasi</h3>
+                        <p>Uttar Pradesh</p> <span class="destination-count">4 stories</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="categories" class="categories-preview">
+        <div class="container">
+            <h2 class="section-title">Explore by Category</h2>
+            <div class="categories-grid">
+                <div class="category-card heritage">
+                    <div class="category-icon">🏛️</div>
+                    <h3>Heritage Sites</h3>
+                    <p>Ancient monuments and historical places</p> <span class="category-count">8 destinations</span>
+                </div>
+                <div class="category-card adventure">
+                    <div class="category-icon">🏔️</div>
+                    <h3>Adventure</h3>
+                    <p>Thrilling experiences and outdoor activities</p> <span class="category-count">12
+                        destinations</span>
+                </div>
+                <div class="category-card beaches">
+                    <div class="category-icon">🏖️</div>
+                    <h3>Beaches</h3>
+                    <p>Pristine coastlines and beach destinations</p> <span class="category-count">6 destinations</span>
+                </div>
+                <div class="category-card spiritual">
+                    <div class="category-icon">🕉️</div>
+                    <h3>Spiritual</h3>
+                    <p>Sacred places and pilgrimage sites</p> <span class="category-count">7 destinations</span>
+                </div>
+                <div class="category-card hill-stations">
+                    <div class="category-icon">⛰️</div>
+                    <h3>Hill Stations</h3>
+                    <p>Cool retreats in the mountains</p> <span class="category-count">9 destinations</span>
+                </div>
+                <div class="category-card wildlife">
+                    <div class="category-icon">🐅</div>
+                    <h3>Wildlife</h3>
+                    <p>National parks and wildlife sanctuaries</p> <span class="category-count">5 destinations</span>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Destination Modal -->
+    <div id="destinationModal" class="modal-overlay">
+        <div class="modal-card">
+            <button class="modal-close" id="closeDestinationModal">&times;</button>
+            <div id="destinationModalContent"></div>
+        </div>
+    </div>
+
+    <!-- Category Modal -->
+    <div id="categoryModal" class="modal-overlay">
+        <div class="modal-card">
+            <button class="modal-close" id="closeCategoryModal">&times;</button>
+            <div id="categoryModalContent"></div>
+        </div>
+    </div>
+
+    <section id="about" class="about-section">
+        <div class="container">
+            <div class="about-content">
+                <h2 class="section-title">About TravelOn</h2>
+                <div class="about-grid">
+                    <div class="about-text">
+                        <h3>Our Mission</h3>
+                        <p>TravelOn is dedicated to showcasing the incredible diversity and beauty of India through
+                            authentic travel stories. We believe that every journey tells a story, and every story has
+                            the power to inspire others to explore the rich tapestry of Indian culture, heritage, and
+                            natural beauty.</p>
+                        <h3>Why India?</h3>
+                        <p>India is not just a destination; it's an experience that transforms you. From the snow-capped
+                            peaks of the Himalayas to the sun-kissed beaches of the south, from ancient temples to
+                            modern cities, India offers a kaleidoscope of experiences that cater to every type of
+                            traveler.</p>
+                        <h3>Our Approach</h3>
+                        <p>We work with local travelers, guides,social media stars and storytellers who share their
+                            authentic experiences and hidden gems. Our goal is to provide you with genuine insights that
+                            go beyond typical tourist attractions, helping you discover the real India.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <h2 class="section-title">Get in Touch</h2>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h3>Contact Information</h3>
+                    <div class="contact-item"> <strong>Email:</strong>travelon.zohomail.in </div>
+                    <div class="contact-item"> <strong>Phone:</strong> +917011756999 </div>
+                    <div class="contact-item"> <strong>Address:</strong> Noida, Uttar Pradesh, India 201304 </div>
+                </div>
+                <div class="contact-form-container">
+                    <form class="contact-form" action="#" method="post">
+                        <h3>Send us a Message</h3>
+                        <div class="form-group"> <label for="name" class="form-label">Name</label> <input type="text"
+                                id="name" name="name" class="form-control" required> </div>
+                        <div class="form-group"> <label for="email" class="form-label">Email</label> <input type="email"
+                                id="email" name="email" class="form-control" required> </div>
+                        <div class="form-group"> <label for="subject" class="form-label">Subject</label> <input
+                                type="text" id="subject" name="subject" class="form-control" required> </div>
+                        <div class="form-group"> <label for="message" class="form-label">Message</label> <textarea
+                                id="message" name="message" class="form-control" rows="5" required></textarea> </div>
+                        <button type="submit" class="btn btn--primary">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="share-story" class="share-story-section">
+        <div class="container">
+            <h2 class="section-title">Write Your Travel Story</h2>
+
+            <div class="share-story-grid">
+                <form id="storyForm" class="story-form">
+                    <h3>Share your experience</h3>
+
+                    <div class="form-group">
+                        <label for="story-name" class="form-label">Your Name</label>
+                        <input type="text" id="story-name" name="story-name" class="form-control"
+                            placeholder="Enter your name">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="story-title" class="form-label">Story Title</label>
+                        <input type="text" id="story-title" name="story-title" class="form-control"
+                            placeholder="e.g. Sunrise at Varanasi Ghats">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="story-location" class="form-label">Location</label>
+                        <input type="text" id="story-location" name="story-location" class="form-control"
+                            placeholder="City, State">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="story-content" class="form-label">Your Story</label>
+                        <textarea id="story-content" name="story-content" rows="8" class="form-control"
+                            placeholder="Write your travel story here..."></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn--primary">Post Story Page</button>
+                    <div class="form-message" id="story-form-message"></div>
+                </form>
+
+
+                <div class="story-hint">
+                    <h3>Tips for a great story</h3>
+                    <ul>
+                        <li>Start with a strong moment (sunrise, first impression, funny incident).</li>
+                        <li>Mention local people, food, culture, or traditions you noticed.</li>
+                        <li>Add small details: sounds, smells, colors, emotions.</li>
+                        <li>End with what you learned or why the place is special to you.</li>
+                    </ul>
+                </div>
+            </div>
+
+            
+            <div class="posted-stories">
+                <h3 class="posted-title">Your Posted Stories</h3>
+                <div class="story-list" id="story-list">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>TravelOn</h3>
+                    <p>Discover Incredible India through authentic travel stories and local experiences from passionate
+                        travelers and local guides.</p>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#destinations">Destinations</a></li>
+                        <li><a href="#categories">Categories</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Popular Destinations</h4>
+                    <ul>
+                        <li><a href="#taj-mahal-story">Taj Mahal, Agra</a></li>
+                        <li><a href="#kerala-story">Kerala Backwaters</a></li>
+                        <li><a href="#jaipur-story">Jaipur Palaces</a></li>
+                        <li><a href="#goa-story">Goa Beaches</a></li>
+                        <li><a href="#destinations">Ladakh Adventures</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy;TravelOn:- Your travel dairy. Made with ❤️ by Kartik</p>
+            </div>
+        </div>
+        <script src="script.js"></script>
+    </footer>
+</body>
+
+</html>

@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TravelOn - Your Story</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <nav class="navbar">
+                <div class="nav-brand">
+                    <a href="index.html#home">
+                        <h1 class="logo">TravelOn</h1>
+                    </a>
+                </div>
+
+                <div class="nav-menu">
+                    <a href="index.html#home" class="nav-link">Home</a>
+                    <a href="index.html#destinations" class="nav-link">Destinations</a>
+                    <a href="index.html#categories" class="nav-link">Categories</a>
+                    <a href="index.html#about" class="nav-link">About</a>
+                    <a href="index.html#contact" class="nav-link">Contact</a>
+                    <a href="login.html" class="nav-link" id="loginNavLink">Login</a>
+                </div>
+
+                <div class="nav-user-wrapper">
+                    <button id="navUserChip" class="nav-user-chip" type="button" style="display:none;">
+                        <span id="navUserChipText">Hi, User</span>
+                        <span class="nav-user-arrow">▾</span>
+                    </button>
+                    <div id="navUserMenu" class="nav-user-menu">
+                        <a href="user-story.html">My Stories</a>
+                        <a href="#" id="navLogoutLink">Logout</a>
+                    </div>
+                </div>
+
+                <div class="nav-toggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <section class="about-section">
+        <div class="container">
+            <h2 id="userStoryTitle" class="section-title">Your Travel Story</h2>
+            
+            <div class="about-grid">
+                <div class="about-text">
+                    <p id="userStoryMeta" style="color:#777; margin-bottom:1rem;"></p>
+                    <p id="userStoryContent" style="white-space:pre-wrap; color:#555;"></p>
+
+                    <a href="index.html#share-story" class="btn btn--primary btn--lg" style="margin-top: 1.5rem;">
+                        ← Back to Write Story
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>TravelOn</h3>
+                    <p>Discover Incredible India through authentic travel stories and local experiences from passionate travelers and local guides.</p>
+                    <div class="social-links">
+                        <a href="#" target="_blank" class="social-link facebook">Facebook</a>
+                        <a href="#" target="_blank" class="social-link instagram">Instagram</a>
+                        <a href="#" target="_blank" class="social-link twitter">Twitter</a>
+                        <a href="#" target="_blank" class="social-link youtube">YouTube</a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html#home">Home</a></li>
+                        <li><a href="index.html#destinations">Destinations</a></li>
+                        <li><a href="index.html#categories">Categories</a></li>
+                        <li><a href="index.html#about">About</a></li>
+                        <li><a href="index.html#contact">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Popular Destinations</h4>
+                    <ul>
+                        <li><a href="taj-mahal.html">Taj Mahal, Agra</a></li>
+                        <li><a href="kerala.html">Kerala Backwaters</a></li>
+                        <li><a href="jaipur.html">Jaipur Palaces</a></li>
+                        <li><a href="goa.html">Goa Beaches</a></li>
+                        <li><a href="index.html#destinations">Ladakh Adventures</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy;TravelOn:- Your travel dairy. Made with ❤️ by Kartik</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        // Load story from localStorage and show it
+        document.addEventListener("DOMContentLoaded", () => {
+            const raw = localStorage.getItem("travelon-current-story");
+            if (!raw) {
+                document.getElementById("userStoryTitle").textContent = "No story found";
+                document.getElementById("userStoryContent").textContent =
+                    "Go back and write a travel story on the main page.";
+                return;
+            }
+
+            const story = JSON.parse(raw);
+            document.getElementById("userStoryTitle").textContent = story.title || "Your Travel Story";
+
+            const metaParts = [];
+            if (story.name) metaParts.push(`By ${story.name}`);
+            if (story.location) metaParts.push(story.location);
+            if (story.date) metaParts.push(story.date);
+
+            document.getElementById("userStoryMeta").textContent = metaParts.join(" • ");
+            document.getElementById("userStoryContent").textContent = story.content || "";
+        });
+    </script>
+</body>
+</html>

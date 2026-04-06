@@ -1,0 +1,839 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    line-height: 1.6;
+    color: #333;
+    background-color: #f9f9f9;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* ========== HEADER & NAVBAR ========== */
+.header {
+    background: #fff;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 0;
+}
+
+.nav-brand .logo {
+    color: #e63946;
+    font-size: 1.8rem;
+}
+
+.nav-menu {
+    display: flex;
+    gap: 1.5rem;
+}
+
+.nav-menu a {
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+.nav-menu a:hover,
+.nav-menu a.active {
+    color: #e63946;
+}
+
+.nav-toggle {
+    display: none;
+    flex-direction: column;
+    cursor: pointer;
+    gap: 5px;
+}
+
+.nav-toggle span {
+    width: 25px;
+    height: 3px;
+    background: #333;
+}
+
+/* ========== HERO SECTION ========== */
+.hero {
+    background: url('images/taj-mahal.jpeg') center/cover no-repeat;
+    color: #fff;
+    height: 80vh;
+    display: flex;
+    align-items: center;
+}
+
+.hero-content {
+    text-align: left;
+}
+
+.hero-title {
+    font-size: 3rem;
+    margin-bottom: 0.5rem;
+}
+
+.hero-subtitle {
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+}
+
+.hero-description {
+    font-size: 1rem;
+    margin-bottom: 1.5rem;
+    max-width: 600px;
+}
+
+/* ========== BUTTONS ========== */
+.btn {
+    text-decoration: none;
+    padding: 0.75rem 1.5rem;
+    border-radius: 50px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.btn--primary {
+    background: #e63946;
+    color: #fff;
+}
+
+.btn--primary:hover {
+    background: #d62839;
+}
+
+/* ========== FEATURED SECTION ========== */
+.featured-section {
+    padding: 4rem 0;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 3rem;
+    color: #e63946;
+}
+
+.featured-grid {
+    display: grid;
+    gap: 2rem;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+}
+
+.featured-card {
+    background: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s;
+}
+
+.featured-card:hover {
+    transform: translateY(-5px);
+}
+
+.featured-card-image {
+    position: relative;
+    height: 200px;
+}
+
+.image-placeholder {
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+    background-position: center;
+}
+
+.taj-mahal {
+    background: url('images/taj-mahal.jpeg') center/cover no-repeat;
+}
+
+.jaipur {
+    background: url('images/jaipur.jpg') center/cover no-repeat;
+}
+
+.kerala {
+    background: url('images/kerala.jpg') center/cover no-repeat;
+}
+
+.goa {
+    background: url('images/goa.jpg') center/cover no-repeat;
+}
+
+.featured-badge {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    background: #e63946;
+    color: #fff;
+    padding: 0.25rem 0.5rem;
+    font-size: 0.8rem;
+    border-radius: 5px;
+}
+
+.featured-card-content {
+    padding: 1rem;
+}
+
+.featured-card-title a {
+    color: #333;
+    text-decoration: none;
+    font-size: 1.1rem;
+    font-weight: 600;
+}
+
+.featured-card-meta {
+    font-size: 0.8rem;
+    color: #777;
+    margin: 0.5rem 0;
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.featured-card-excerpt {
+    font-size: 0.9rem;
+    margin-bottom: 0.5rem;
+}
+
+.read-more-btn {
+    color: #e63946;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+/* ========== DESTINATIONS SECTION ========== */
+.destinations-section {
+    padding: 4rem 0;
+}
+
+.destinations-grid,
+.categories-grid {
+    display: grid;
+    gap: 2rem;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.destination-card {
+    background: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s;
+}
+
+.destination-card:hover {
+    transform: translateY(-5px);
+}
+
+.destination-image {
+    width: 100%;
+    height: 150px;
+    background-size: cover;
+    background-position: center;
+}
+
+/* Consistent .jpg usage */
+.taj-mahal-dest {
+    background: url('images/taj-mahal.jpeg') center/cover no-repeat;
+}
+
+.jaipur-dest {
+    background: url('images/jaipur.jpg') center/cover no-repeat;
+}
+
+.kerala-dest {
+    background: url('images/kerala.jpg') center/cover no-repeat;
+}
+
+.goa-dest {
+    background: url('images/goa.jpg') center/cover no-repeat;
+}
+
+.ladakh-dest {
+    background: url('images/ladakh.jpg') center/cover no-repeat;
+}
+
+.varanasi-dest {
+    background: url('images/varanasi.jpg') center/cover no-repeat;
+}
+
+.agra-dest {
+    background: url('images/agra.jpg') center/cover no-repeat;
+}
+
+.destination-content {
+    padding: 1rem;
+    text-align: center;
+}
+
+.destination-content h3 {
+    color: #e63946;
+    margin-bottom: 0.3rem;
+}
+
+.destination-content p {
+    font-size: 0.9rem;
+    margin-bottom: 0.3rem;
+    color: #555;
+}
+
+/* ========== MODAL STYLES ========== */
+.modal-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.45);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+}
+
+.modal-overlay.active {
+    display: flex;
+}
+
+.modal-card {
+    background: #fff;
+    max-width: 600px;
+    width: 90%;
+    border-radius: 14px;
+    padding: 1.75rem 1.5rem;
+    box-shadow: 0 18px 45px rgba(0, 0, 0, 0.25);
+    max-height: 80vh;
+    overflow-y: auto;
+    position: relative;
+}
+
+.modal-title {
+    font-size: 1.4rem;
+    color: #e63946;
+    margin-bottom: 0.5rem;
+}
+
+.modal-meta {
+    font-size: 0.85rem;
+    color: #777;
+    margin-bottom: 1rem;
+}
+
+.modal-meta span {
+    margin-right: 1rem;
+}
+
+.modal-body {
+    font-size: 0.95rem;
+    color: #444;
+    line-height: 1.7;
+}
+
+.modal-close {
+    border: none;
+    background: transparent;
+    font-size: 1.4rem;
+    cursor: pointer;
+    position: absolute;
+    top: 0.75rem;
+    right: 1rem;
+}
+
+/* Hidden counters for JS */
+.destination-count,
+.category-count {
+    display: none;
+}
+
+/* ========== CATEGORIES PREVIEW ========== */
+.categories-preview {
+    padding: 4rem 0;
+}
+
+.category-card {
+    background: #fff;
+    padding: 1rem;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s;
+}
+
+.category-card:hover {
+    transform: translateY(-5px);
+}
+
+.category-icon {
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+}
+
+/* ========== ABOUT SECTION ========== */
+.about-section {
+    padding: 4rem 0;
+}
+
+.about-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 2rem;
+}
+
+.about-text h3 {
+    color: #e63946;
+    margin-bottom: 0.5rem;
+}
+
+.about-text p {
+    margin-bottom: 1rem;
+    color: #555;
+}
+
+.stat-card {
+    background: #fff;
+    padding: 1rem;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.stat-number {
+    font-size: 1.5rem;
+    color: #e63946;
+    font-weight: 700;
+}
+
+.stat-label {
+    font-size: 0.9rem;
+    color: #555;
+}
+
+/* ========== CONTACT SECTION ========== */
+.contact-section {
+    padding: 4rem 0;
+}
+
+.contact-grid {
+    display: grid;
+    gap: 2rem;
+    grid-template-columns: 1fr 1fr;
+}
+
+.contact-info h3 {
+    color: #e63946;
+    margin-bottom: 1rem;
+}
+
+.contact-item {
+    margin-bottom: 0.5rem;
+    color: #555;
+}
+
+.contact-form .form-group {
+    margin-bottom: 1rem;
+}
+
+.contact-form .form-label {
+    display: block;
+    margin-bottom: 0.3rem;
+}
+
+.contact-form .form-control {
+    width: 100%;
+    padding: 0.5rem;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+.contact-form button {
+    margin-top: 0.5rem;
+}
+
+/* ========== FOOTER ========== */
+.footer {
+    background: #333;
+    color: #fff;
+    padding: 3rem 0 1rem;
+}
+
+.footer a {
+    color: #fff;
+    text-decoration: none;
+}
+
+.footer-bottom {
+    text-align: center;
+    margin-top: 2rem;
+    font-size: 0.8rem;
+}
+
+/* ========== SHARE STORY SECTION ========== */
+.share-story-section {
+    padding: 4rem 0;
+    background: #f4f4f8;
+}
+
+.share-story-grid {
+    display: grid;
+    gap: 2rem;
+    grid-template-columns: 2fr 1fr;
+    align-items: flex-start;
+}
+
+.story-form {
+    background: #fff;
+    padding: 1.5rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.story-form h3 {
+    margin-bottom: 1rem;
+    color: #e63946;
+}
+
+.story-form .form-group {
+    margin-bottom: 1rem;
+}
+
+.story-form .form-label {
+    display: block;
+    margin-bottom: 0.3rem;
+    font-weight: 500;
+}
+
+.story-form .form-control {
+    width: 100%;
+    padding: 0.6rem 0.75rem;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 0.95rem;
+    resize: vertical;
+}
+
+.story-form .form-control:focus {
+    outline: none;
+    border-color: #e63946;
+    box-shadow: 0 0 0 2px rgba(230, 57, 70, 0.15);
+}
+
+/* Shared form message styles (used in multiple places) */
+.form-message {
+    margin-top: 0.75rem;
+    font-size: 0.9rem;
+}
+
+.form-message--error {
+    color: #d9534f;
+}
+
+.form-message--success {
+    color: #28a745;
+}
+
+.story-hint {
+    background: #fff;
+    padding: 1.5rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    font-size: 0.95rem;
+}
+
+.story-hint h3 {
+    margin-bottom: 0.75rem;
+    color: #333;
+}
+
+.story-hint ul {
+    padding-left: 1.2rem;
+}
+
+.story-hint li {
+    margin-bottom: 0.4rem;
+    color: #555;
+}
+
+/* Posted stories list */
+.posted-stories {
+    margin-top: 3rem;
+}
+
+.posted-title {
+    margin-bottom: 1rem;
+    color: #333;
+}
+
+.story-list {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.user-story-card {
+    background: #fff;
+    padding: 1.2rem 1.4rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    font-size: 0.95rem;
+    white-space: pre-wrap;
+}
+
+.user-story-title {
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin-bottom: 0.3rem;
+    color: #e63946;
+}
+
+.user-story-meta {
+    font-size: 0.8rem;
+    color: #777;
+    margin-bottom: 0.6rem;
+}
+
+/* ========== NAV USER CHIP & DROPDOWN ========== */
+.nav-user-wrapper {
+    position: relative;
+    margin-left: 1rem;
+}
+
+/* Single, non-duplicated chip definition */
+.nav-user-chip {
+    font-size: 0.85rem;
+    padding: 0.25rem 0.8rem;
+    border-radius: 999px;
+    border: 1px solid #e63946;
+    background: #f1faee;
+    color: #1d3557;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    white-space: nowrap;
+    cursor: pointer;
+}
+
+/* Online dot */
+.nav-user-chip::before {
+    content: "";
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #2ecc71;
+}
+
+.nav-user-arrow {
+    font-size: 0.7rem;
+}
+
+/* Dropdown menu */
+.nav-user-menu {
+    position: absolute;
+    top: 120%;
+    right: 0;
+    min-width: 140px;
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+    padding: 0.3rem 0;
+    display: none;
+    z-index: 200;
+}
+
+.nav-user-menu a {
+    display: block;
+    padding: 0.45rem 0.9rem;
+    font-size: 0.9rem;
+    color: #333;
+    text-decoration: none;
+}
+
+.nav-user-menu a:hover {
+    background: #f5f5f5;
+}
+
+/* Show when JS adds .open */
+.nav-user-menu.open {
+    display: block;
+}
+
+/* ========== AUTH PAGES ========== */
+/* body on these pages should have class="auth-page" */
+.auth-page {
+    background: linear-gradient(135deg, #e63946 0%, #f1faee 40%, #1d3557 100%);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Make header slightly translucent on auth pages for readability */
+.auth-page .header {
+    background: rgba(255, 255, 255, 0.15);
+    box-shadow: none;
+    backdrop-filter: blur(8px);
+}
+
+.auth-section {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 3rem 1rem;
+}
+
+.auth-card {
+    width: 100%;
+    max-width: 420px;
+    background: rgba(255, 255, 255, 0.95);
+    padding: 2rem 1.8rem;
+    border-radius: 18px;
+    box-shadow: 0 18px 40px rgba(0, 0, 0, 0.18);
+    backdrop-filter: blur(6px);
+}
+
+.auth-card h2 {
+    margin-bottom: 0.4rem;
+    text-align: center;
+    color: #e63946;
+}
+
+.auth-subtitle {
+    text-align: center;
+    font-size: 0.9rem;
+    color: #777;
+    margin-bottom: 1.8rem;
+}
+
+.auth-card .form-group {
+    margin-bottom: 1rem;
+}
+
+.auth-card .form-label {
+    font-weight: 500;
+    margin-bottom: 0.35rem;
+    display: block;
+}
+
+.auth-card .form-control {
+    width: 100%;
+    padding: 0.6rem 0.75rem;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 0.95rem;
+}
+
+.auth-card .form-control:focus {
+    outline: none;
+    border-color: #e63946;
+    box-shadow: 0 0 0 2px rgba(230, 57, 70, 0.15);
+}
+
+.auth-actions {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.75rem;
+    margin-top: 0.5rem;
+}
+
+.auth-link {
+    font-size: 0.85rem;
+    color: #e63946;
+    text-decoration: none;
+}
+
+.auth-link:hover {
+    text-decoration: underline;
+}
+
+.auth-switch {
+    margin-top: 1.3rem;
+    font-size: 0.9rem;
+    text-align: center;
+    color: #555;
+}
+
+.auth-switch a {
+    color: #e63946;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.auth-switch a:hover {
+    text-decoration: underline;
+}
+
+.auth-logged-in {
+    margin-top: 1rem;
+    padding: 0.75rem;
+    border-radius: 8px;
+    background: #f1faee;
+    font-size: 0.9rem;
+    color: #333;
+}
+
+/* ========== RESPONSIVE STYLES ========== */
+@media (max-width: 1024px) {
+    .destinations-grid,
+    .categories-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 768px) {
+    .destinations-grid,
+    .categories-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .share-story-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .about-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .nav-menu {
+        display: none;
+        flex-direction: column;
+        gap: 1rem;
+        background: #fff;
+        position: absolute;
+        top: 100%;
+        right: 0;
+        width: 200px;
+        padding: 1rem;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    }
+
+    .nav-menu.active {
+        display: flex;
+    }
+
+    .nav-toggle {
+        display: flex;
+    }
+    .nav-user-wrapper,
+    .nav-user-chip {
+        display: none !important;
+    }
+
+    .auth-card {
+        padding: 1.6rem 1.4rem;
+    }
+}

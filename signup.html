@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TravelOn - Sign Up</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="container">
+            <nav class="navbar">
+                <div class="nav-brand">
+                    <a href="index.html#home">
+                        <h1 class="logo">TravelOn</h1>
+                    </a>
+                </div>
+
+                <div class="nav-menu">
+                    <a href="index.html#home" class="nav-link">Home</a>
+                    <a href="index.html#destinations" class="nav-link">Destinations</a>
+                    <a href="index.html#categories" class="nav-link">Categories</a>
+                    <a href="index.html#about" class="nav-link">About</a>
+                    <a href="index.html#contact" class="nav-link">Contact</a>
+                    <a href="login.html" class="nav-link" id="loginNavLink">Login</a>
+                </div>
+
+                <div class="nav-user-wrapper">
+                    <button id="navUserChip" class="nav-user-chip" type="button" style="display:none;">
+                        <span id="navUserChipText">Hi, User</span>
+                        <span class="nav-user-arrow">▾</span>
+                    </button>
+                    <div id="navUserMenu" class="nav-user-menu">
+                        <a href="user-story.html">My Stories</a>
+                        <a href="#" id="navLogoutLink">Logout</a>
+                    </div>
+                </div>
+
+                <div class="nav-toggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <section class="auth-section">
+        <div class="container">
+            <div class="auth-card">
+                <h2>Create Account</h2>
+                <form id="signupForm">
+                    <div class="form-group">
+                        <label class="form-label" for="signup-name">Full Name</label>
+                        <input type="text" id="signup-name" class="form-control" required>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label" for="signup-email">Email</label>
+                        <input type="email" id="signup-email" class="form-control" required>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label" for="signup-password">Password</label>
+                        <input type="password" id="signup-password" class="form-control" required>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label" for="signup-confirm">Confirm Password</label>
+                        <input type="password" id="signup-confirm" class="form-control" required>
+                    </div>
+                    <button type="submit" class="btn btn--primary" style="width:100%;">Sign Up</button>
+                    <div id="signup-message" class="form-message"></div>
+                </form>
+                <div class="auth-switch">
+                    <p>Already have an account? <a href="login.html">Login</a></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>TravelOn</h3>
+                    <p>Discover Incredible India through authentic travel stories and local experiences from passionate
+                        travelers and local guides.</p>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#destinations">Destinations</a></li>
+                        <li><a href="#categories">Categories</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Popular Destinations</h4>
+                    <ul>
+                        <li><a href="#taj-mahal-story">Taj Mahal, Agra</a></li>
+                        <li><a href="#kerala-story">Kerala Backwaters</a></li>
+                        <li><a href="#jaipur-story">Jaipur Palaces</a></li>
+                        <li><a href="#goa-story">Goa Beaches</a></li>
+                        <li><a href="#destinations">Ladakh Adventures</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy;TravelOn:- Your travel dairy. Made with ❤️ by Kartik</p>
+            </div>
+        </div>
+        <script src="script.js"></script>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
